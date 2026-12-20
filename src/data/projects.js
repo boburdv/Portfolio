@@ -5,7 +5,7 @@ export const projects = [
     description: "A movie streaming web platform designed for English learners to improve their listening and vocabulary skills by watching curated films.",
     tech: ["Next.js", "Supabase", "Tailwind", "TMDB API", "Google Drive"],
     github: "https://github.com/boburdv/EngflixWeb",
-    live: "https://engflixtv.vercel.app",
+    live: "https://engflix.vercel.app",
   },
   {
     id: 2,
