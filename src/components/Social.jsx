@@ -6,14 +6,6 @@ export default function Social() {
   return (
     <div className="flex gap-6 sm:gap-6 text-[#162232]">
       <a
-        href="https://instagram.com/boburdv"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="Instagram"
-      >
-        <RiInstagramFill className="text-[22px] sm:text-[24px]" />
-      </a>
-      <a
         href="https://github.com/boburdv"
         target="_blank"
         rel="noopener noreferrer"
@@ -36,6 +28,14 @@ export default function Social() {
         aria-label="Telegram"
       >
         <FaTelegram className="text-[22px] sm:text-[24px]" />
+      </a>
+      <a
+        href="https://instagram.com/boburdv"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram"
+      >
+        <RiInstagramFill className="text-[22px] sm:text-[24px]" />
       </a>
     </div>
   );
