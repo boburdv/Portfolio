@@ -14,20 +14,20 @@ export default function Social() {
         <FaGithub className="text-[22px] sm:text-[24px]" />
       </a>
       <a
-        href="https://linkedin.com/in/boburdv"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="LinkedIn"
-      >
-        <FaLinkedin className="text-[22px] sm:text-[24px]" />
-      </a>
-      <a
         href="https://t.me/boburdv"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Telegram"
       >
         <FaTelegram className="text-[22px] sm:text-[24px]" />
+      </a>
+      <a
+        href="https://linkedin.com/in/boburdv"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="LinkedIn"
+      >
+        <FaLinkedin className="text-[22px] sm:text-[24px]" />
       </a>
       <a
         href="https://instagram.com/boburdv"
